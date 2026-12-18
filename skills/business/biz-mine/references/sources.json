@@ -1,0 +1,20 @@
+{
+ "境内":[
+ ["数字产品与分销","SaaS 授权分销 续费", "site:ccgp.gov.cn 软件订阅 续费 成交公告", "软件 厂商 渠道合作伙伴 续费 申请政策"],
+ ["痛点与真实需求","在线客服 外包 服务", "site:ccgp.gov.cn 在线客服 外包 中标公告", "客服外包 服务商 合作伙伴 远程 价格"],
+ ["AI成本重构","智能字幕 人工校对", "高校 字幕 制作 校对 服务 成交公告", "字幕 人工校对 服务 计价 AI"],
+ ["服务业数字化","线上培训 课程制作", "site:edu.cn 在线课程制作 成交公告", "在线课程制作 服务商 报价 渠道合作"],
+ ["分散资源组织","新媒体运营 外包", "site:ccgp.gov.cn 新媒体账号 运营服务 成交公告", "新媒体 代运营 服务商 合作伙伴 价格"],
+ ["可复制服务","软件实施 培训", "site:edu.cn 软件培训 服务 采购结果", "SaaS 实施服务商 渠道合作 申请 条款"],
+ ["补漏与复核","数字内容 无障碍", "网站 无障碍 改造 服务 成交公告", "网站无障碍 检测 服务商 合作伙伴"]],
+ "跨境":[
+ ["美国与加拿大","Chinese language quality assurance", "US Canada Chinese localization contract award translation services", "North America translation agency freelance simplified Chinese vendors application remote"],
+ ["日本与韩国","中国語 翻訳 外注", "日本 中国語 翻訳 業務委託 落札 結果", "한국 중국어 번역 프리랜서 모집 일본 中国語 翻訳者 募集 在宅"],
+ ["英国与澳新","Chinese subtitling", "Australia UK Mandarin subtitling translation tender awarded", "UK Australia Chinese subtitling freelance vendor application translation agency"],
+ ["东南亚","Chinese localization", "Singapore Malaysia Chinese translation services awarded GeBIZ", "Singapore Chinese translation agency remote translator vendor application terms"],
+ ["欧洲大陆","Chinese localization", "European translation agency English to Simplified Chinese remote freelance localization site:proz.com/jobs", "Europe translation agency freelance Chinese translator vendor registration requirements"],
+ ["中东及新兴市场","Chinese localization", "UAE Dubai Mandarin translation localization services outsourcing tender", "Dubai Chinese translation language agency freelance vendor registration"],
+ ["全球补漏","Chinese customer support", "outsourcing remote Chinese customer support contract jobs service provider", "multilingual customer support outsourcing partner China remote vendor requirements"]],
+ "常查":["ccgp.gov.cn","edu.cn","proz.com","find-tender.service.gov.uk","gebiz.gov.sg","upwork.com","crowdworks.jp","lancers.jp","partnerstack.com","impact.com","g2.com","github.com"],
+ "注":"站名为候选方向，不代表已接通。实际访问情况看每轮引擎记录和已返回域名。跨境日常主题可在此更换，不把海外限定在翻译。"
+}

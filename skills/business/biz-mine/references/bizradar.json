@@ -1,0 +1,13 @@
+{
+  "economic": {
+    "provider": "deepseek",
+    "default": "deepseek-flash",
+    "endpoint": "https://api.deepseek.com/v1"
+  },
+  "expert": null,
+  "daily_usd": 0.1,
+  "exam_usd": 0.05,
+  "max_calls": 16,
+  "max_search_groups": 18,
+  "ttl_days": 30
+}
